@@ -1,0 +1,51 @@
+{
+  "video": "cut.mp4",
+  "words": "words.json",
+  "accent": "#FF2D6F",
+  "accent2": "#7A5CFF",
+  "fix_words": { "Cloud": "Claude" },
+  "emphasis": ["surpreender", "simples", "faz", "horas"],
+  "scenes": [
+    {
+      "type": "title", "start": 0, "end": "w11-0.05",
+      "lines": [
+        { "text": "O Claude agora pode", "size": 54 },
+        { "text": "editar seus vídeos", "size": 56, "words_at": ["w4", "w5", "w6"] },
+        { "text": "sozinho", "hero": true, "at": "w8" }
+      ]
+    },
+    {
+      "type": "steps", "start": "w11-0.05", "end": "w22-0.06",
+      "items": [
+        { "text": "Carrega o EditaMax", "at": "w11" },
+        { "text": "Manda seu vídeo", "at": "w14" },
+        { "text": "Diz o que quer", "at": "w18" }
+      ]
+    },
+    {
+      "type": "chat", "start": "w30-0.15", "end": "w45e+0.45",
+      "title": "Você só faz isso:", "title_accent": "isso",
+      "files": [
+        { "name": "EditaMax.md", "label": "Arquivo", "at": "w34" },
+        { "name": "meu-video.mp4", "label": "Vídeo", "at": "w40" }
+      ],
+      "prompt": "Edita esse vídeo pra mim",
+      "type_from": "w42", "type_to": "w45-0.05", "send_at": "w45"
+    },
+    { "type": "slam", "start": "w46-0.15", "end": "w47-0.02", "text": "Pronto!", "at": "w46" },
+    {
+      "type": "checklist", "start": "w53-0.1", "end": "w66-0.1",
+      "items": [
+        { "text": "Corta as pausas", "at": "w53" },
+        { "text": "Coloca legendas", "at": "w55+0.25" },
+        { "text": "Cria animações", "at": "w56" },
+        { "text": "Edita com referência", "at": "w59" }
+      ]
+    },
+    {
+      "type": "cta", "start": "w76-0.1", "at": "w76",
+      "headline": "Comenta", "keyword": "EDITAR", "type_at": "w77", "send_at": "w81",
+      "sub": "e receba o EditaMax pronto", "sub_accent": "EditaMax", "sub_at": "w83", "avatar": "EM"
+    }
+  ]
+}
